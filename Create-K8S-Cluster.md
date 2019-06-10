@@ -109,7 +109,10 @@ kops create cluster eunex.k8s.local \
 ```
 注意:
 
+集群名称必须以 k8s.local 结束，否则需要配置 AWS DNS
+
 cloud-labels 可以替换为你想要设置的EC2 实例的 label
+
 --node-count 1 请勿修改，首次创建出集群后还需要滚动更新来修改配置，过多的节点会导致滚动更新集群过慢
 
 #<<< 注释的部分的内容根据实际情况填写
